@@ -12,3 +12,20 @@ header{display:flex;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
 input,select,textarea,button{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);padding:10px;border-radius:4px}
 button{cursor:pointer}form.stack{display:grid;gap:12px}progress{position:fixed;top:0;left:0;width:100%;height:3px;accent-color:var(--accent)}
 .focus header,.focus footer{display:none}footer{color:var(--muted);border-top:1px solid var(--line)}
+body{padding-bottom:90px}.wide .prose{max-width:90ch}.row{display:flex;flex-wrap:wrap;gap:16px}
+h2{margin-top:64px}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}.features>:first-child{grid-column:1/-1}
+.features img,.features .sky{width:100%;height:300px;object-fit:cover}
+.sky{background:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 60%,#fff,transparent),radial-gradient(ellipse at 75% 10%,#2c3a55,#171E29 70%);color:#F0EDE5;padding-left:24px;padding-right:24px}
+.observatory{margin-top:64px;padding:8px 32px 32px;border:1px solid var(--line);border-radius:50% 50% 8px 8px/80px 80px 8px 8px;text-align:center}
+.player{position:fixed;bottom:12px;left:12px;right:12px;max-width:520px;margin:auto;display:flex;gap:8px;padding:8px;background:var(--bg2);border:1px solid var(--line);border-radius:8px}.player input,.player select{min-width:0;flex:1}
+body{background:radial-gradient(ellipse at 15% 0,#1d2740 0,transparent 45%),var(--bg);background-attachment:fixed}[data-theme=paper]{background:var(--bg)}
+h1,h2,h3,.prose{font-family:"Cormorant Garamond",Georgia,serif}header{font-family:Syne,sans-serif;font-size:14px;gap:16px}header b{width:100%;font:700 20px Syne,sans-serif;letter-spacing:.04em}
+header a{text-decoration:none}header a:hover{color:var(--accent)}button{font-family:Syne,sans-serif}button:hover{border-color:var(--accent);box-shadow:0 0 18px #c5a77d55}
+.hero,.banner{min-height:62vh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 24px;background-size:cover;background-position:center}
+.hero{background-image:linear-gradient(#10131866,var(--bg)),url("https://images.unsplash.com/photo-1728506972831-193841eb2961?auto=format&fit=crop&w=2000&q=70")}.banner{color:#F0EDE5;min-height:44vh}
+.sky-wrap{position:relative;height:60vh;background:#0b1020;color:#F0EDE5;border-radius:50% 50% 8px 8px/120px 120px 8px 8px;overflow:hidden}.sky-wrap canvas{width:100%;height:100%;cursor:crosshair}
+.sky-wrap p{position:absolute;bottom:24px;left:24px;right:24px;text-align:center;font:28px "Cormorant Garamond",serif;pointer-events:none}
+.thought{text-align:center;min-height:60vh;display:grid;place-content:center}.thought .row{justify-content:center}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.tiles button{height:140px;background:linear-gradient(160deg,var(--surface),var(--bg2))}
+.hero,.banner{position:relative;overflow:hidden;border-radius:4px}.hero::after,.banner::after{content:"";position:absolute;inset:-200px 0 0;pointer-events:none;opacity:.18;background:repeating-linear-gradient(105deg,transparent 0 38px,#cfe0ff 38px 39px,transparent 39px 83px);-webkit-mask:repeating-linear-gradient(#000 0 40px,transparent 40px 200px);mask:repeating-linear-gradient(#000 0 40px,transparent 40px 200px);animation:fall 1.2s linear infinite}
+@keyframes fall{to{transform:translateY(200px)}}@media(prefers-reduced-motion:reduce){.hero::after,.banner::after{animation:none;display:none}}

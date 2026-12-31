@@ -17,5 +17,5 @@ export async function requireAdmin() {
   if (!data) redirect("/admin/login");
   return db;
 }
-export const image = (path: string) => `${url}/storage/v1/object/public/images/${path}`;
+export const image = (path: string) => path.startsWith("http") ? path : `${url}/storage/v1/object/public/images/${path}`;
 export const day = (d: string) => new Date(d).toLocaleDateString("en-IN", { dateStyle: "long", timeZone: "Asia/Kolkata" });
